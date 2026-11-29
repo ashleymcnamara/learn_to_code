@@ -842,6 +842,7 @@ for systems, embedded software, performance work, and understanding memory.
   **Free**
 - [CSS on MDN](https://developer.mozilla.org/en-US/docs/Web/CSS) - CSS docs.
   **Free**
+- [CSS Masterclass](https://www.systemtutor.com/courses/css) - Learn CSS from scratch by building real-world UI elements. The course includes hands-on coding practice so you can immediately apply what you’ve learned. **Free**
 - [web.dev Learn](https://web.dev/learn) - modern web platform learning from
   Google. **Free**
 - [Frontend Mentor](https://www.frontendmentor.io/) - design-to-code practice
