@@ -758,6 +758,9 @@ or buy them when they match your goals.
 - [Real Python](https://realpython.com/) - practical tutorials. **Mixed**
 - [Exercism Python](https://exercism.org/tracks/python) - exercises and
   community feedback. **Free**
+- [Paul's Python Course](https://paulspythoncourse.com) - browser-based course
+  where you build 116 projects, from print() to machine learning. Nothing to
+  install, and the first part needs no account. **Free**
 
 ### Java
 
